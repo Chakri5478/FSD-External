@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>JavaScript User Defined Object Demo</h1>
+    <p id="output"></p>
+    <script>
+        function Student(name,age,marks){
+            this.name=name;
+            this.age=age;
+            this.marks=marks;
+            this.displayInfo=function(){
+                return "name:"+this.name+"<br>"+"age:"+this.age+"<br>"+"marks:"+this.marks;
+            };
+        }
+        Object.defineProperty(Student.prototype,"grade",{
+            get:function(){
+                if(this.marks>90) return "A";
+                else if(this.marks>80) return "B";
+                else if(this.marks>70) return "C";
+                else if(this.marks>60) return "D";
+                else return "FAIL";
+            },
+            set:function(newMarks){
+                this.marks=newMarks;
+            }
+        });
+        let student1=new Student("chakri",19,87);
+        let info=student1.displayInfo();
+        let grade=student1.grade;
+        student1.grade=56;
+        let updateGrade=student1.grade;
+        document.getElementById("output").innerHTML=
+        info+"<br>"+
+        "Initial Grade:"+grade+"<br>"+
+        "Updated Marks:"+student1.marks+"<br>"+
+        "Updated Grade"+updateGrade;
+    </script>
+</body>
+</html>

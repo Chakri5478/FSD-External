@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Audio and Video</h1>
+    <h2>Audio Tag</h2>
+
+    <audio controls id="audio">
+        <source src="https://www.w3schools.com/html/horse.mp3" type="audio/mpeg">
+        your browser doesnt support the audio
+    </audio>
+    <button onclick="audioback()">Backward 10s</button>
+    <button onclick="audioforword()">Forword 10s</button>
+    <h2>Video Tag</h2>
+    <video controls id="video">
+        <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+        your browser doesnt support the video
+    </video>
+    <button onclick="videobackword()">Backword 10s</button>
+    <button onclick="videoforword()">Forword 10s</button>
+    <script>
+        let audio=document.getElementById("audio");
+        function audioback(){
+            audio.currentTime+=10;
+        }
+        function audioforword(){
+            audio.currentTime-=10;
+        }
+        let video=document.getElementById("video");
+        function videobackword(){
+            video.currentTime+=10;
+        }
+        function videoforword(){
+            video.currentTime-=10;
+        }
+    </script>
+</body>
+</html>

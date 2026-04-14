@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>DOB Manipulation Example</h1>
+    <p id="myText">This is the original text.</p>
+    <img src="image1.png" alt="image" id="myImage">
+    <br>
+    <button onclick="changeText()">Change text</button>
+    <button onclick="changeImage()">Change image</button>
+    <script>
+        function changeText(){
+            document.getElementById("myText").innerHTML="this is the changed text using javascript.";
+        }
+        function changeImage(){
+            document.getElementById("myImage").src="image2.png";
+        }
+    </script>
+</body>
+</html>

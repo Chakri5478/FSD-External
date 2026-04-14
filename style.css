@@ -1,0 +1,16 @@
+.external-Style{
+    color: white;
+    background-color: gray;
+    padding: 10px;
+    border: 2px solid black;
+}
+body{
+    background-color: lightblue;
+}
+*{
+    margin: 20px;
+}
+a[href]{
+    text-decoration: none;
+    color: orange;
+}
